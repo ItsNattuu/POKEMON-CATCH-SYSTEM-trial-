@@ -1,0 +1,27 @@
+public enum PokeBall
+{
+    PokeBall,
+    GreatBall,
+    UltraBall,
+    PremierBall,
+    SafariBall,
+    SportBall,
+    HeavyBall,
+    LuxuryBall,
+    HealBall,
+    LureBall,
+    NetBall,
+    RepeatBall,
+    DiveBall,
+    DuskBall,
+    LevelBall,
+    FastBall,
+    NestBall,
+    TimerBall,
+    QuickBall,
+    LoveBall,
+    MoonBall,
+    DreamBall,
+    ParkBall,
+    MasterBall
+}
